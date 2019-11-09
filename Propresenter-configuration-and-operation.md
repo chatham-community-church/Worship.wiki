@@ -1,7 +1,15 @@
 Preparation:
-Turn Propresenter sync back on
+- Turn Dropbox sync back on but only open Propresenter on one computer
 - Dropbox icon at the top of the screen
 - At the bottom of the dialog, "Syncing paused" will change into "Resume syncing"
+- Turn off backgrounds on all announcements slides that do not have backgrounds.
+- Timer control box in the upper right of a slide controls all of them; right click and select 15 seconds.
+- REEL Announcements: The last slide has to be enabled for looping to work.  It has to be set to "go to next" in the right-click menu.  Also clear the background for all slides that don't have an explicit background.
+- For all elements: sermon and announcements, we want to see the slide itself on the Stage Display, so you add a bull horn icon by right clicking and Add cue/Stage display layout/sermon (for both sermon and announcements).  Insert the Song bullhorn for songs.  Click on the first slide for each and make sure that they have the correct preview.
+- Make sure there are never words on the first slide for any song.
+- Sermon is done after the whole rest of the thing is done
+- Duplicate the playlist first and then add the sermons.  You left-click to select the playlist and then go to the edit menu and select Duplicate.
+- File/Import/Import Powerpoint.  CCC Staff dropbox/1 Playlist/NCH or PBO/Series name/date and author.  Leave 'Import all slides as JPEG images' selected and then Open.  Once it is in the library: Transitions should be clips (No smoking sign at the right of the top and change to scissors).  Resize the document resolution (see the yellow warning sign).  Clear background cue.  Add the bullhorn cue.  Then add a clock cue: right click/Add cue/Timer cue/Elapsed time; right click/edit cues/elapsed time and select action Reset and start timer.
 
 After:
 When Propresenter is running at church, Dropbox must be turned off to avoid changes in the library propagating back.
@@ -9,6 +17,8 @@ When Propresenter is running at church, Dropbox must be turned off to avoid chan
 - At the bottom of the dialog, "Up to date" will change into "Pause syncing"
 
 Propresenter operation:
+- Put "begin service" slide up 1 minute before the countdown is done so the performers know that we're ready.
+- Countdown clock is in the Messages menu, called Countdown 1.  Set a time, refresh, and then hit start.  Then hit "Show message".  At the end, hit "Hide" unless you want it to go off by itself.
 - Menu item
 - Say "revert" if there is a dialog that happens.
 - Upper-left buttons disappear all, the background, or the foreground ("slides").
@@ -22,11 +32,20 @@ Propresenter operation:
 - Pause the background when people are talking
 - Library is below the preview window; always named starting with '1' for the things that are there every week; like '1 ANNOUNCEMENTS'
 - Playlists: This is where the lists are present, date and location in the names.  The plan is to keep everything but the sermon slides the same between campuses.
-- Planning center is where we import the play lists from.  There is a '+' at the bottom of Playlists; 'New PCO Playlist'/Worship services/campus/date and then press 'select'.  Right-click and press "Find library matches".  Sometimes it does not find one or another, so it says "Drop ProPresenter Document Here".  Drag from the library and drop into the box.  If not in the library, can pull from CCLI (Planning center will let me know which ones).
+- Planning center is where we import the play lists from.  There is a '+' at the bottom of Playlists; 'New PCO Playlist'/Worship services/campus/date and then press 'select'.  Right-click and press "Find library matches".  Sometimes it does not find one or another, so it says "Drop ProPresenter Document Here".  Drag from the library and drop into the box.  If not in the library, can pull from CCLI (Planning center will let me know which ones).  Then right click and select "Convert to non-PCO", which is what finally pulls it in; it then becomes blue.
 - **Orange frame means it is on the screen; blue frame means you are editing.**
 - Backgrounds persist, so when you jump from one slide set to another you'll get the wrong background unless you pick on the first slide.
 - View/queue palette shows all the kinds of queues/widgets you can add.
 - Unlink button will remove the library stuff from a particular playlist entry, so you can put another one in its place.
+- Drag from the library the announcement reel into the playlist location for announcements.
+- There is both a "1 REEL Announcements" for the preview and a "1 Announcements" for the announcements; delete the prompt from the playlist that was a reminder to add it.
+- Add slides for all prompts (like Baptism).  You can add using the '+' button and 'New Document' and name it Baptism.  Then copy the slide from the announcements reel and paste into the new document, then delete the old blank slide.
+- Right click 'Remove Queue ... background' on the slide itself to remove the background.  You can't do that from the editor.  You will also need to right-click/Add Cue/Add clear action cue/clear background
+- Add '1 Begin service' before the first song.
+
+Slide control:
+- Right click (or command-click and select one or more slides) to both get a menu and to start editing a slide with a blue screen.  Right click gives a menu that includes disable **(do not delete)** a slide.  "Quick edit" for live editing.
+- If you paste, it puts things after the last blue selected slide.
 
 Later: MIDI programming
 - Programmed in Vista
