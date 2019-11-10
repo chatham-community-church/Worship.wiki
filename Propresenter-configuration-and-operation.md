@@ -10,6 +10,7 @@ Preparation:
 - Sermon is done after the whole rest of the thing is done
 - Duplicate the playlist first and then add the sermons.  You left-click to select the playlist and then go to the edit menu and select Duplicate.
 - File/Import/Import Powerpoint.  CCC Staff dropbox/1 Playlist/NCH or PBO/Series name/date and author.  Leave 'Import all slides as JPEG images' selected and then Open.  Once it is in the library: Transitions should be clips (No smoking sign at the right of the top and change to scissors).  Resize the document resolution (see the yellow warning sign).  Clear background cue.  Add the bullhorn cue.  Then add a clock cue: right click/Add cue/Timer cue/Elapsed time; right click/edit cues/elapsed time and select action Reset and start timer.
+- Make sure we have the correct announcements by looking at (? Something online somewhere Michelle will tell me about?)
 
 After:
 When Propresenter is running at church, Dropbox must be turned off to avoid changes in the library propagating back.
@@ -17,6 +18,9 @@ When Propresenter is running at church, Dropbox must be turned off to avoid chan
 - At the bottom of the dialog, "Up to date" will change into "Pause syncing"
 
 Propresenter operation:
+- Turn off the wifi
+- Vista lighting program runs (from task bar) and select "Open PBO Sunday Morning".  First time you hit play, it will do blackout.  Second one is lights.
+- Push play and see if we get anything; if not press the output button on the upper right
 - Put "begin service" slide up 1 minute before the countdown is done so the performers know that we're ready.
 - Countdown clock is in the Messages menu, called Countdown 1.  Set a time, refresh, and then hit start.  Then hit "Show message".  At the end, hit "Hide" unless you want it to go off by itself.
 - Menu item
