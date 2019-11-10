@@ -59,6 +59,7 @@ North Chatham:
 - Lighting: The blue banner shows which is live.  The yellow one can be edited.  To change stage colors, single click on the four center lights (5,6,7,8) and then use the color palette on the right and the intensity along with saturation to adjust the color.  Intensity is usually all the way up.
 - Be sure to go ahead to the lighting cue at the end of the sequence so that the lights get turned off before shutting down the Vista lighting control program.
 - Hearing assistance devices put back into case and into monitor case.
+- Return the lighting key to the main office.
 
 Slide control:
 - Right click (or command-click and select one or more slides) to both get a menu and to start editing a slide with a blue screen.  Right click gives a menu that includes disable **(do not delete)** a slide.  "Quick edit" for live editing.
