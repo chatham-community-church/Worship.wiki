@@ -18,6 +18,7 @@ When Propresenter is running at church, Dropbox must be turned off to avoid chan
 - At the bottom of the dialog, "Up to date" will change into "Pause syncing"
 
 Propresenter operation:
+- Turn on room power (BPO)
 - Turn off the wifi
 - Vista lighting program runs (from task bar) and select "Open PBO Sunday Morning".  First time you hit play, it will do blackout.  Second one is lights.
 - Push play and see if we get anything; if not press the output button on the upper right
@@ -46,6 +47,7 @@ Propresenter operation:
 - Add slides for all prompts (like Baptism).  You can add using the '+' button and 'New Document' and name it Baptism.  Then copy the slide from the announcements reel and paste into the new document, then delete the old blank slide.
 - Right click 'Remove Queue ... background' on the slide itself to remove the background.  You can't do that from the editor.  You will also need to right-click/Add Cue/Add clear action cue/clear background
 - Add '1 Begin service' before the first song.
+- Verify that the stage display monitor is on
 
 Slide control:
 - Right click (or command-click and select one or more slides) to both get a menu and to start editing a slide with a blue screen.  Right click gives a menu that includes disable **(do not delete)** a slide.  "Quick edit" for live editing.
