@@ -50,12 +50,15 @@ Propresenter operation:
 - Verify that the stage display monitor is on
 
 North Chatham:
+- Hearing assistance devices come out of monitor box and put on back table
 - Lighting computer has purple dongle (and a power cord in the bag).  Plug the Ethernet from the wall into it.  Roman plugs in a video output.
 - Propresenter computer also has a power adapter. Brown laptop bag in sound board has clicker and an extender cable; pull the USB receiver out of the clicker and plug it in.  Plug in audio output if we have audio to do with video.  Stage monitor duplicate display is in another bag in the sound board.
 - Check lights; if they don't come up, ask people at Woods to flip the breaker box for the lights.
 - Turn off stage and house lights with special light key
 - Turn on the projector on stage after computer is plugged in
 - Lighting: The blue banner shows which is live.  The yellow one can be edited.  To change stage colors, single click on the four center lights (5,6,7,8) and then use the color palette on the right and the intensity along with saturation to adjust the color.  Intensity is usually all the way up.
+- Be sure to go ahead to the lighting cue at the end of the sequence so that the lights get turned off before shutting down the Vista lighting control program.
+- Hearing assistance devices put back into case and into monitor case.
 
 Slide control:
 - Right click (or command-click and select one or more slides) to both get a menu and to start editing a slide with a blue screen.  Right click gives a menu that includes disable **(do not delete)** a slide.  "Quick edit" for live editing.
