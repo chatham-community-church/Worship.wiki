@@ -49,6 +49,9 @@ Propresenter operation:
 - Add '1 Begin service' before the first song.
 - Verify that the stage display monitor is on
 
+Display layout:
+![](https://github.com/chatham-community-church/Worship/blob/master/wiki_images/display_layout.jpg?raw=true)
+
 North Chatham:
 - Hearing assistance devices come out of monitor box and put on back table
 - Lighting computer has purple dongle (and a power cord in the bag).  Plug the Ethernet from the wall into it.  Roman plugs in a video output.
