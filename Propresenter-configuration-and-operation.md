@@ -17,8 +17,13 @@ When Propresenter is running at church, Dropbox must be turned off to avoid chan
 - Dropbox icon at the top of the screen
 - At the bottom of the dialog, "Up to date" will change into "Pause syncing"
 
-Propresenter operation:
+System operation in Pittsboro:
 - Turn on room power (BPO)
+- Make sure that the laptop is connected to the various systems as shown below in the two images, one from the left side of the laptop and the other from the right
+![](https://github.com/chatham-community-church/Worship/blob/master/wiki_images/PBO_laptop_left.jpg?raw=true)
+![](https://github.com/chatham-community-church/Worship/blob/master/wiki_images/PBO_laptop_right.jpg?raw=true)
+
+Propresenter operation:
 - Turn off the wifi
 - Vista lighting program runs (from task bar) and select "Open PBO Sunday Morning".  First time you hit play, it will do blackout.  Second one is lights.
 - Push play and see if we get anything; if not press the output button on the upper right
