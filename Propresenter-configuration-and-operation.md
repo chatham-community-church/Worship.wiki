@@ -17,11 +17,18 @@ When Propresenter is running at church, Dropbox must be turned off to avoid chan
 - Dropbox icon at the top of the screen
 - At the bottom of the dialog, "Up to date" will change into "Pause syncing"
 
-System operation in Pittsboro:
+System setup in Pittsboro:
 - Turn on room power (BPO)
 - Make sure that the laptop is connected to the various systems as shown below in the two images, one from the left side of the laptop and the other from the right
 ![](https://github.com/chatham-community-church/Worship/blob/master/wiki_images/PBO_laptop_left.jpg?raw=true)
 ![](https://github.com/chatham-community-church/Worship/blob/master/wiki_images/PBO_laptop_right.jpg?raw=true)
+
+System setup at Woods:
+Plug the lighting control Ethernet cable into the wall near the windows as shown in the image below.  Make sure that the connector is connected securely; check again if lighting is not working when the system is completely set up.  If the cables are well connected and lighting is not working, check the bank of white slider switches at the back of the stage to make sure they are on.  If they are, ask someone from the School to toggle the lighting-control breakers.
+![](https://github.com/chatham-community-church/Worship/blob/master/wiki_images/woods_lighting_connection.jpg?raw=true)
+
+The other end of the lighting-control Ethernet cable goes into the laptop that has the lighting-control dongle, as shown in the image below.  (The video team also plugs in a Thunderbolt connector to drive a signal to them with the sermon slides.)
+![](https://github.com/chatham-community-church/Worship/blob/master/wiki_images/woods_lighting_laptop.jpg?raw=true)
 
 Propresenter operation:
 - Turn off the wifi
