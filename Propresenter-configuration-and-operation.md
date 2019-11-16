@@ -83,7 +83,7 @@ Once the connections to the computers and the projector and stage monitor have a
 - Backgrounds persist, so when you jump from one slide set to another you'll get the wrong background unless you pick on the first slide.
 - Verify that the stage display monitor is on
 
-# Slide control
+## Slide control and editing
 - Right click (or command-click and select one or more slides) to both get a menu and to start editing a slide with a blue screen.  Right click gives a menu that includes disable **(do not delete)** a slide.  "Quick edit" for live editing.
 - If you paste, it puts things after the last blue selected slide.
 
