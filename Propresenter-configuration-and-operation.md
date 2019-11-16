@@ -11,7 +11,11 @@
 - Make sure we have the correct announcements by looking at (? Something online somewhere Michelle will tell me about?)
 - Sermon is done after the whole rest of the thing is done
    - Duplicate the playlist first and then add the sermons.  You left-click to select the playlist and then go to the edit menu and select Duplicate.
+   - Edit each file separately to insert the sermon as described below
    - File/Import/Import Powerpoint.  CCC Staff dropbox/1 Playlist/NCH or PBO/Series name/date and author.  Leave 'Import all slides as JPEG images' selected and then Open.  Once it is in the library: Transitions should be clips (No smoking sign at the right of the top and change to scissors).  Resize the document resolution (see the yellow warning sign).  Clear background cue.  Add the bullhorn cue and select sermon.  Then add a clock cue: right click/Add cue/Timer cue/Elapsed time; right click/edit cues/elapsed time and select action Reset and start timer.
+- Close Propresenter on all computers and then re-enable Dropbox sync and wait for it to synchronize all files to both computers.
+- Open Propresenter on one computer at a time to ensure that each has the correct information in its files.
+- Turn off Dropbox sync on both computers and disable their Wifi
 
 ## After
 When Propresenter is running at church, Dropbox must be turned off to avoid changes in the library propagating back.
