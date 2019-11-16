@@ -35,8 +35,8 @@
    - Turn of Wifi
 
 # System setup in Pittsboro
-- Turn on room power (BPO)
-- Make sure that the laptop is connected to the various systems as shown below in the two images, one from the left side of the laptop and the other from the right
+- Turn on room power using the touchscreen control on the rack to house right of the stage.
+- Make sure that the laptop is connected to the various systems as shown below in the two images, one from the left side of the laptop and the other from the right.
 ![](https://github.com/chatham-community-church/Worship/blob/master/wiki_images/PBO_laptop_left.jpg?raw=true)
 ![](https://github.com/chatham-community-church/Worship/blob/master/wiki_images/PBO_laptop_right.jpg?raw=true)
 
@@ -46,6 +46,7 @@ Plug the lighting control Ethernet cable into the wall near the windows as shown
 
 The other end of the lighting-control Ethernet cable goes into the laptop that has the lighting-control dongle, as shown in the image below.  (The video team also plugs in a Thunderbolt connector to drive a signal to them with the sermon slides.)
 ![](https://github.com/chatham-community-church/Worship/blob/master/wiki_images/woods_lighting_laptop.jpg?raw=true)
+- Vista lighting program runs (from task bar) and select "Open PBO Sunday Morning".  First time you hit play, it will do blackout.  Second one is lights.
 
 The ProPresenter computer has several connections, as shown in the two images below.
 ![](https://github.com/chatham-community-church/Worship/blob/master/wiki_images/woods_laptop_left.jpg?raw=true)
@@ -55,14 +56,12 @@ Once the connections to the computers and the projector and stage monitor have a
 ![](https://github.com/chatham-community-church/Worship/blob/master/wiki_images/projector_remote.jpg?raw=true)
 
 # Propresenter operation
-- Turn off the wifi
-- Vista lighting program runs (from task bar) and select "Open PBO Sunday Morning".  First time you hit play, it will do blackout.  Second one is lights.
-- Push play and see if we get anything; if not press the output button on the upper right
+- Say "revert" if there is a dialog when opening Propresenter.
+- Push play and see if we get anything; if not press the output button on the upper right.
 - **Orange frame means it is on the screen; blue frame means you are editing.**
 - Put "begin service" slide up 1 minute before the countdown is done so the performers know that we're ready.
 - Messages is where we do the clock
    - Countdown clock is in the Messages menu, called Countdown 1.  Set a time, refresh, and then hit start.  Then hit "Show message".  At the end, hit "Hide" unless you want it to go off by itself.
-- Say "revert" if there is a dialog that happens.
 - Upper-left buttons disappear all, the background, or the foreground ("slides").
 - Slide editor
 - Output button turns all the video black on the main screens.
