@@ -1,4 +1,4 @@
-Preparation:
+# Preparation
 - Turn Dropbox sync back on but only open Propresenter on one computer
 - Dropbox icon at the top of the screen
 - At the bottom of the dialog, "Syncing paused" will change into "Resume syncing"
@@ -12,25 +12,25 @@ Preparation:
 - File/Import/Import Powerpoint.  CCC Staff dropbox/1 Playlist/NCH or PBO/Series name/date and author.  Leave 'Import all slides as JPEG images' selected and then Open.  Once it is in the library: Transitions should be clips (No smoking sign at the right of the top and change to scissors).  Resize the document resolution (see the yellow warning sign).  Clear background cue.  Add the bullhorn cue.  Then add a clock cue: right click/Add cue/Timer cue/Elapsed time; right click/edit cues/elapsed time and select action Reset and start timer.
 - Make sure we have the correct announcements by looking at (? Something online somewhere Michelle will tell me about?)
 
-After:
+## After
 When Propresenter is running at church, Dropbox must be turned off to avoid changes in the library propagating back.
 - Dropbox icon at the top of the screen
 - At the bottom of the dialog, "Up to date" will change into "Pause syncing"
 
-System setup in Pittsboro:
+# System setup in Pittsboro
 - Turn on room power (BPO)
 - Make sure that the laptop is connected to the various systems as shown below in the two images, one from the left side of the laptop and the other from the right
 ![](https://github.com/chatham-community-church/Worship/blob/master/wiki_images/PBO_laptop_left.jpg?raw=true)
 ![](https://github.com/chatham-community-church/Worship/blob/master/wiki_images/PBO_laptop_right.jpg?raw=true)
 
-System setup at Woods:
+# System setup at Woods
 Plug the lighting control Ethernet cable into the wall near the windows as shown in the image below.  Make sure that the connector is connected securely; check again if lighting is not working when the system is completely set up.  If the cables are well connected and lighting is not working, check the bank of white slider switches at the back of the stage to make sure they are on.  If they are, ask someone from the School to toggle the lighting-control breakers.
 ![](https://github.com/chatham-community-church/Worship/blob/master/wiki_images/woods_lighting_connection.jpg?raw=true)
 
 The other end of the lighting-control Ethernet cable goes into the laptop that has the lighting-control dongle, as shown in the image below.  (The video team also plugs in a Thunderbolt connector to drive a signal to them with the sermon slides.)
 ![](https://github.com/chatham-community-church/Worship/blob/master/wiki_images/woods_lighting_laptop.jpg?raw=true)
 
-Propresenter operation:
+# Propresenter operation
 - Turn off the wifi
 - Vista lighting program runs (from task bar) and select "Open PBO Sunday Morning".  First time you hit play, it will do blackout.  Second one is lights.
 - Push play and see if we get anything; if not press the output button on the upper right
@@ -61,10 +61,10 @@ Propresenter operation:
 - Add '1 Begin service' before the first song.
 - Verify that the stage display monitor is on
 
-Display layout:
+# Display layout
 ![](https://github.com/chatham-community-church/Worship/blob/master/wiki_images/display_layout.jpg?raw=true)
 
-North Chatham:
+# North Chatham
 - Hearing assistance devices come out of monitor box and put on back table
 - Lighting computer has purple dongle (and a power cord in the bag).  Plug the Ethernet from the wall into it.  Roman plugs in a video output.
 - Propresenter computer also has a power adapter. Brown laptop bag in sound board has clicker and an extender cable; pull the USB receiver out of the clicker and plug it in.  Plug in audio output if we have audio to do with video.  Stage monitor duplicate display is in another bag in the sound board.
@@ -76,11 +76,11 @@ North Chatham:
 - Hearing assistance devices put back into case and into monitor case.
 - Return the lighting key to the main office.
 
-Slide control:
+# Slide control
 - Right click (or command-click and select one or more slides) to both get a menu and to start editing a slide with a blue screen.  Right click gives a menu that includes disable **(do not delete)** a slide.  "Quick edit" for live editing.
 - If you paste, it puts things after the last blue selected slide.
 
-Later: MIDI programming
+# Later: MIDI programming
 - Programmed in Vista
 - Tweak the coloring week to week
 - Vista will be programmed for the whole series going forward
