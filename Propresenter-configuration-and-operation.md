@@ -30,6 +30,13 @@ Plug the lighting control Ethernet cable into the wall near the windows as shown
 The other end of the lighting-control Ethernet cable goes into the laptop that has the lighting-control dongle, as shown in the image below.  (The video team also plugs in a Thunderbolt connector to drive a signal to them with the sermon slides.)
 ![](https://github.com/chatham-community-church/Worship/blob/master/wiki_images/woods_lighting_laptop.jpg?raw=true)
 
+The ProPresenter computer has several connections, as shown in the two images below.
+![](https://github.com/chatham-community-church/Worship/blob/master/wiki_images/woods_laptop_left.jpg?raw=true)
+![](https://github.com/chatham-community-church/Worship/blob/master/wiki_images/woods_laptop_right.jpg?raw=true)
+
+Once the connections to the computers and the projector and stage monitor have all been attached and the computer is turned on, use the remote control that is stored in or around the audio control panel on stage to turn on the projector (see image below).
+![](https://github.com/chatham-community-church/Worship/blob/master/wiki_images/projector_remote.jpg?raw=true)
+
 # Propresenter operation
 - Turn off the wifi
 - Vista lighting program runs (from task bar) and select "Open PBO Sunday Morning".  First time you hit play, it will do blackout.  Second one is lights.
