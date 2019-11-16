@@ -1,7 +1,7 @@
 # Preparation of the Propresenter decks (Saturday night)
 - Turn Dropbox sync on but only open Propresenter on one computer
-..- Dropbox icon at the top of the screen
-..- At the bottom of the dialog, "Syncing paused" will change into "Resume syncing"
+..* Dropbox icon at the top of the screen
+..* At the bottom of the dialog, "Syncing paused" will change into "Resume syncing"
 - Turn off backgrounds on all announcements slides that do not have backgrounds.
 - Timer control box in the upper right of a slide controls all of them; right click and select 15 seconds.
 - REEL Announcements: The last slide has to be enabled for looping to work.  It has to be set to "go to next" in the right-click menu.  Also clear the background for all slides that don't have an explicit background.
