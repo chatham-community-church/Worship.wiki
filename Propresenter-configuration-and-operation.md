@@ -41,12 +41,25 @@
 ![](https://github.com/chatham-community-church/Worship/blob/master/wiki_images/PBO_laptop_right.jpg?raw=true)
 
 # System setup at Woods
+Hearing assistance devices come out of monitor box and put on back table
+
 Plug the lighting control Ethernet cable into the wall near the windows as shown in the image below.  Make sure that the connector is connected securely; check again if lighting is not working when the system is completely set up.  If the cables are well connected and lighting is not working, check the bank of white slider switches at the back of the stage to make sure they are on.  If they are, ask someone from the School to toggle the lighting-control breakers.
 ![](https://github.com/chatham-community-church/Worship/blob/master/wiki_images/woods_lighting_connection.jpg?raw=true)
 
 The other end of the lighting-control Ethernet cable goes into the laptop that has the lighting-control dongle, as shown in the image below.  (The video team also plugs in a Thunderbolt connector to drive a signal to them with the sermon slides.)
 ![](https://github.com/chatham-community-church/Worship/blob/master/wiki_images/woods_lighting_laptop.jpg?raw=true)
 - Vista lighting program runs (from task bar) and select "Open PBO Sunday Morning".  First time you hit play, it will do blackout.  Second one is lights.
+- Lighting: The blue banner shows which is live.  The yellow one can be edited.  To change stage colors, single click on the four center lights (5,6,7,8) and then use the color palette on the right and the intensity along with saturation to adjust the color.  Intensity is usually all the way up.  See the image below.
+![](https://github.com/chatham-community-church/Worship/blob/master/wiki_images/lighting_controls_woods.jpg?raw=true)
+- To change the house lights, select the lighting control group (pentagon) near the four back lights (see image below).
+![](https://github.com/chatham-community-church/Worship/blob/master/wiki_images/lighting_groups.jpg?raw=true)
+- Be sure to go ahead to the lighting cue at the end of the sequence so that the lights get turned off before shutting down the Vista lighting control program.
+
+- Propresenter computer also has a power adapter. Brown laptop bag in sound board has clicker and an extender cable; pull the USB receiver out of the clicker and plug it in.  Plug in audio output if we have audio to do with video.  Stage monitor duplicate display is in another bag in the sound board.
+- Check lights; if they don't come up, ask people at Woods to flip the breaker box for the lights.
+- Turn off stage and house lights with special light key
+- Turn on the projector on stage after computer is plugged in
+- Return the lighting key to the main office.
 
 The ProPresenter computer has several connections, as shown in the two images below.
 ![](https://github.com/chatham-community-church/Worship/blob/master/wiki_images/woods_laptop_left.jpg?raw=true)
@@ -58,12 +71,12 @@ Once the connections to the computers and the projector and stage monitor have a
 # Propresenter operation
 - Say "revert" if there is a dialog when opening Propresenter.
 - Push play and see if we get anything; if not press the output button on the upper right.
-- **Orange frame means it is on the screen; blue frame means you are editing.**
 - Put "begin service" slide up 1 minute before the countdown is done so the performers know that we're ready.
 - Messages is where we do the clock
    - Countdown clock is in the Messages menu, called Countdown 1.  Set a time, refresh, and then hit start.  Then hit "Show message".  At the end, hit "Hide" unless you want it to go off by itself.
 - Upper-left buttons disappear all, the background, or the foreground ("slides").
-- Slide editor
+- Slide editor can be used to change slides
+   - **Orange frame means it is on the screen; blue frame means you are editing.**
 - Output button turns all the video black on the main screens.
 - Command comma opens up the preferences pane: Display icon: Enable Stage Display to turn on the "confidence monitor". Output is on the right, then SD is in the middle, and a grey thing with task bar is on the left.
 - Pause the background when people are talking
@@ -72,21 +85,6 @@ Once the connections to the computers and the projector and stage monitor have a
 
 # Display layout
 ![](https://github.com/chatham-community-church/Worship/blob/master/wiki_images/display_layout.jpg?raw=true)
-
-# North Chatham
-- Hearing assistance devices come out of monitor box and put on back table
-- Lighting computer has purple dongle (and a power cord in the bag).  Plug the Ethernet from the wall into it.  Roman plugs in a video output.
-- Propresenter computer also has a power adapter. Brown laptop bag in sound board has clicker and an extender cable; pull the USB receiver out of the clicker and plug it in.  Plug in audio output if we have audio to do with video.  Stage monitor duplicate display is in another bag in the sound board.
-- Check lights; if they don't come up, ask people at Woods to flip the breaker box for the lights.
-- Turn off stage and house lights with special light key
-- Turn on the projector on stage after computer is plugged in
-- Lighting: The blue banner shows which is live.  The yellow one can be edited.  To change stage colors, single click on the four center lights (5,6,7,8) and then use the color palette on the right and the intensity along with saturation to adjust the color.  Intensity is usually all the way up.  See the image below.
-![](https://github.com/chatham-community-church/Worship/blob/master/wiki_images/lighting_controls_woods.jpg?raw=true)
-- To change the house lights, select the lighting control group (pentagon) near the four back lights (see image below).
-![](https://github.com/chatham-community-church/Worship/blob/master/wiki_images/lighting_groups.jpg?raw=true)
-- Be sure to go ahead to the lighting cue at the end of the sequence so that the lights get turned off before shutting down the Vista lighting control program.
-- Hearing assistance devices put back into case and into monitor case.
-- Return the lighting key to the main office.
 
 # Slide control
 - Right click (or command-click and select one or more slides) to both get a menu and to start editing a slide with a blue screen.  Right click gives a menu that includes disable **(do not delete)** a slide.  "Quick edit" for live editing.
