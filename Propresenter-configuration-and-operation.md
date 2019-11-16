@@ -12,11 +12,11 @@
 - Drag from the library the announcement reel into the playlist location for announcements.
 - There is both a "1 REEL Announcements" for the preview and a "1 Announcements" for the announcements; delete the prompt from the playlist that was a reminder to add it.
 - Add slides for all prompts (like Baptism).  You can add using the '+' button and 'New Document' and name it Baptism.  Then copy the slide from the announcements reel and paste into the new document, then delete the old blank slide.
-- Right click 'Remove Queue ... background' on the slide itself to remove the background.  You can't do that from the editor.  You will also need to right-click/Add Cue/Add clear action cue/clear background
 - Add '1 Begin service' before the first song.
 - Turn off backgrounds on all announcements slides that do not have backgrounds.
 - Timer control box in the upper right of a slide controls all of them; right click and select 15 seconds.
 - REEL Announcements: The last slide has to be enabled for looping to work.  It has to be set to "go to next" in the right-click menu.  Also clear the background for all slides that don't have an explicit background.
+   - Right click 'Remove Queue ... background' on the slide itself to remove the background.  You can't do that from the editor.  You will also need to right-click/Add Cue/Add clear action cue/clear background
 - For all elements: sermon and announcements, we want to see the slide itself on the Stage Display, so you add a bull horn icon by right clicking and Add cue/Stage display layout/sermon (for both sermon and announcements).  Insert the Song bullhorn for songs.  Click on the first slide for each and make sure that they have the correct preview.
 - Make sure there are never words on the first slide for any song.
 - Make sure we have the correct announcements by looking at (? Something online somewhere Michelle will tell me about?)
