@@ -41,7 +41,7 @@
 ![](https://github.com/chatham-community-church/Worship/blob/master/wiki_images/PBO_laptop_right.jpg?raw=true)
 
 # System setup at Woods
-Hearing assistance devices come out of monitor box and put on back table
+Hearing assistance devices come out of monitor box and go on a high table in the back of the room where people enter.
 
 Plug the lighting control Ethernet cable into the wall near the windows as shown in the image below.  Make sure that the connector is connected securely; check again if lighting is not working when the system is completely set up.  If the cables are well connected and lighting is not working, check the bank of white slider switches at the back of the stage to make sure they are on.  If they are, ask someone from the School to toggle the lighting-control breakers.
 ![](https://github.com/chatham-community-church/Worship/blob/master/wiki_images/woods_lighting_connection.jpg?raw=true)
@@ -55,10 +55,8 @@ The other end of the lighting-control Ethernet cable goes into the laptop that h
 ![](https://github.com/chatham-community-church/Worship/blob/master/wiki_images/lighting_groups.jpg?raw=true)
 - Be sure to go ahead to the lighting cue at the end of the sequence so that the lights get turned off before shutting down the Vista lighting control program.
 
-- Propresenter computer also has a power adapter. Brown laptop bag in sound board has clicker and an extender cable; pull the USB receiver out of the clicker and plug it in.  Plug in audio output if we have audio to do with video.  Stage monitor duplicate display is in another bag in the sound board.
-- Check lights; if they don't come up, ask people at Woods to flip the breaker box for the lights.
-- Turn off stage and house lights with special light key
-- Turn on the projector on stage after computer is plugged in
+The Propresenter computer also has a power adapter. Brown laptop bag in sound board has clicker and an extender cable; pull the USB receiver out of the clicker and plug it in.  Plug in audio output if we have audio to do with video.  Stage monitor duplicate display is in another bag in the sound board.
+- Turn off fluorescent stage and house lights with special light key from the main office.
 - Return the lighting key to the main office.
 
 The ProPresenter computer has several connections, as shown in the two images below.
@@ -69,6 +67,8 @@ Once the connections to the computers and the projector and stage monitor have a
 ![](https://github.com/chatham-community-church/Worship/blob/master/wiki_images/projector_remote.jpg?raw=true)
 
 # Propresenter operation
+- The display layout on the Propresenter computer should look like this:
+![](https://github.com/chatham-community-church/Worship/blob/master/wiki_images/display_layout.jpg?raw=true)
 - Say "revert" if there is a dialog when opening Propresenter.
 - Push play and see if we get anything; if not press the output button on the upper right.
 - Put "begin service" slide up 1 minute before the countdown is done so the performers know that we're ready.
@@ -82,9 +82,6 @@ Once the connections to the computers and the projector and stage monitor have a
 - Pause the background when people are talking
 - Backgrounds persist, so when you jump from one slide set to another you'll get the wrong background unless you pick on the first slide.
 - Verify that the stage display monitor is on
-
-# Display layout
-![](https://github.com/chatham-community-church/Worship/blob/master/wiki_images/display_layout.jpg?raw=true)
 
 # Slide control
 - Right click (or command-click and select one or more slides) to both get a menu and to start editing a slide with a blue screen.  Right click gives a menu that includes disable **(do not delete)** a slide.  "Quick edit" for live editing.
