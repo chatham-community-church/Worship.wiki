@@ -80,6 +80,8 @@ Once the connections to the computers and the projector and stage monitor have a
 - Turn on the projector on stage after computer is plugged in
 - Lighting: The blue banner shows which is live.  The yellow one can be edited.  To change stage colors, single click on the four center lights (5,6,7,8) and then use the color palette on the right and the intensity along with saturation to adjust the color.  Intensity is usually all the way up.  See the image below.
 ![](https://github.com/chatham-community-church/Worship/blob/master/wiki_images/lighting_controls_woods.jpg?raw=true)
+- To change the house lights, select the lighting control group (pentagon) near the four back lights (see image below).
+![](https://github.com/chatham-community-church/Worship/blob/master/wiki_images/lighting_groups.jpg?raw=true)
 - Be sure to go ahead to the lighting cue at the end of the sequence so that the lights get turned off before shutting down the Vista lighting control program.
 - Hearing assistance devices put back into case and into monitor case.
 - Return the lighting key to the main office.
