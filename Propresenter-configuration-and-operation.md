@@ -2,26 +2,27 @@
 - Turn Dropbox sync on but only open Propresenter on one computer
    - Dropbox icon at the top of the screen
    - At the bottom of the dialog, "Syncing paused" will change into "Resume syncing"
-- Library is below the preview window; always named starting with '1' for the things that are there every week; like '1 ANNOUNCEMENTS'
+- Library is below the preview window.  This is filled in from Planning center and includes place-holders for items to insert, always named starting with '1' for the things that are there every week; like '1 ANNOUNCEMENTS'.
 - Playlists: This is where the lists are present, date and location in the names.  The plan is to keep everything but the sermon slides the same between campuses.
-- Planning center is where we import the play lists from.  There is a '+' at the bottom of Playlists; 'New PCO Playlist'/Worship services/campus/date and then press 'select'.  Right-click and press "Find library matches".  Sometimes it does not find one or another, so it says "Drop ProPresenter Document Here".  Drag from the library and drop into the box.  If not in the library, can pull from CCLI (Planning center will let me know which ones).  Then right click and select "Convert to non-PCO", which is what finally pulls it in; it then becomes blue.
-- SongSelect is the CCLI licensing company.  Type song name to find and hit enter.
-- Bibles has scripture
-- View/queue palette shows all the kinds of queues/widgets you can add.
-- Unlink button will remove the library stuff from a particular playlist entry, so you can put another one in its place.
+   - Planning center is where we import the play lists from.  There is a '+' at the bottom of Playlists; 'New PCO Playlist'/Worship services/campus/date and then press 'select'.  Right-click and press "Find library matches".  Sometimes it does not find one or another, so it says "Drop ProPresenter Document Here".  Drag from the library and drop into the box.  If not in the library, can pull from CCLI (Planning center will let me know which ones).  Then right click and select "Convert to non-PCO", which is what finally pulls it in; it then becomes blue.
+   - Unlink button will remove the library stuff from a particular playlist entry, so you can put another one in its place.
 - Drag from the library the announcement reel into the playlist location for announcements.
-- There is both a "1 REEL Announcements" for the preview and a "1 Announcements" for the announcements; delete the prompt from the playlist that was a reminder to add it.
 - Add slides for all prompts (like Baptism).  You can add using the '+' button and 'New Document' and name it Baptism.  Then copy the slide from the announcements reel and paste into the new document, then delete the old blank slide.
-- Add '1 Begin service' before the first song.
-- Turn off backgrounds on all announcements slides that do not have backgrounds.
-- Timer control box in the upper right of a slide controls all of them; right click and select 15 seconds.
+   - There is both a "1 REEL Announcements" for the preview and a "1 Announcements" for the announcements; delete each prompt from the playlist that was a reminder to add it.
+   - Add '1 Begin service' before the first song.
+   - Turn off backgrounds on all announcements slides that do not have backgrounds.
+- Make sure we have the correct announcements by looking at **(@todo Something online somewhere Michelle will tell me about?)**
 - REEL Announcements: The last slide has to be enabled for looping to work.  It has to be set to "go to next" in the right-click menu.  Also clear the background for all slides that don't have an explicit background.
    - Right click 'Remove Queue ... background' on the slide itself to remove the background.  You can't do that from the editor.  You will also need to right-click/Add Cue/Add clear action cue/clear background
+   - Timer control box in the upper right of a slide controls all of them; right click and select 15 seconds.
+   - Turn off backgrounds on all announcements slides that do not have backgrounds.
 - For all elements: sermon and announcements, we want to see the slide itself on the Stage Display, so you add a bull horn icon by right clicking and Add cue/Stage display layout/sermon (for both sermon and announcements).  Insert the Song bullhorn for songs.  Click on the first slide for each and make sure that they have the correct preview.
 - Make sure there are never words on the first slide for any song.
-- Make sure we have the correct announcements by looking at (? Something online somewhere Michelle will tell me about?)
 - For all elements: sermon and announcements, we want to see the slide itself on the Stage Display, so you add a bull horn icon by right clicking and Add cue/Stage display layout/sermon (for both sermon and announcements).  Insert the Song bullhorn for songs.  Click on the first slide for each and make sure that they have the correct preview.
 - Template: Songs, use CCC/Template 1. (Select it in the play list and have the letters turn white to change all slides in a song, select just one slide for that).  Words at the top of the screen and large and bold (this is in the template)
+- SongSelect is the CCLI licensing company.  Type song name to find and hit enter if one is missing.
+- Bibles has scripture, insert as needed.
+- View/queue palette shows all the kinds of queues/widgets you can add.
 - Sermon is done after the whole rest of the thing is done
    - Duplicate the playlist first and then add the sermons.  You left-click to select the playlist and then go to the edit menu and select Duplicate.
    - Edit each file separately to insert the sermon as described below
