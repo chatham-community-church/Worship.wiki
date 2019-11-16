@@ -2,15 +2,16 @@
 - Turn Dropbox sync on but only open Propresenter on one computer
    - Dropbox icon at the top of the screen
    - At the bottom of the dialog, "Syncing paused" will change into "Resume syncing"
+- For all elements: sermon and announcements, we want to see the slide itself on the Stage Display, so you add a bull horn icon by right clicking and Add cue/Stage display layout/sermon (for both sermon and announcements).  Insert the Song bullhorn for songs.  Click on the first slide for each and make sure that they have the correct preview.
 - Turn off backgrounds on all announcements slides that do not have backgrounds.
 - Timer control box in the upper right of a slide controls all of them; right click and select 15 seconds.
 - REEL Announcements: The last slide has to be enabled for looping to work.  It has to be set to "go to next" in the right-click menu.  Also clear the background for all slides that don't have an explicit background.
 - For all elements: sermon and announcements, we want to see the slide itself on the Stage Display, so you add a bull horn icon by right clicking and Add cue/Stage display layout/sermon (for both sermon and announcements).  Insert the Song bullhorn for songs.  Click on the first slide for each and make sure that they have the correct preview.
 - Make sure there are never words on the first slide for any song.
-- Sermon is done after the whole rest of the thing is done
-- Duplicate the playlist first and then add the sermons.  You left-click to select the playlist and then go to the edit menu and select Duplicate.
-- File/Import/Import Powerpoint.  CCC Staff dropbox/1 Playlist/NCH or PBO/Series name/date and author.  Leave 'Import all slides as JPEG images' selected and then Open.  Once it is in the library: Transitions should be clips (No smoking sign at the right of the top and change to scissors).  Resize the document resolution (see the yellow warning sign).  Clear background cue.  Add the bullhorn cue.  Then add a clock cue: right click/Add cue/Timer cue/Elapsed time; right click/edit cues/elapsed time and select action Reset and start timer.
 - Make sure we have the correct announcements by looking at (? Something online somewhere Michelle will tell me about?)
+- Sermon is done after the whole rest of the thing is done
+   - Duplicate the playlist first and then add the sermons.  You left-click to select the playlist and then go to the edit menu and select Duplicate.
+   - File/Import/Import Powerpoint.  CCC Staff dropbox/1 Playlist/NCH or PBO/Series name/date and author.  Leave 'Import all slides as JPEG images' selected and then Open.  Once it is in the library: Transitions should be clips (No smoking sign at the right of the top and change to scissors).  Resize the document resolution (see the yellow warning sign).  Clear background cue.  Add the bullhorn cue and select sermon.  Then add a clock cue: right click/Add cue/Timer cue/Elapsed time; right click/edit cues/elapsed time and select action Reset and start timer.
 
 ## After
 When Propresenter is running at church, Dropbox must be turned off to avoid changes in the library propagating back.
