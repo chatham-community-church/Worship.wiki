@@ -4,13 +4,12 @@
    - Dropbox icon at the top of the screen
    - At the bottom of the dialog, "Syncing paused" will change into "Resume syncing"
 - Run ProPresenter on the PBO laptop only (the NCH laptop has a bowling-ball login image).
-   - Library is below the preview window.  This is filled in from Planning center and includes place-holders for items to insert, always named starting with '1' for the things that are there every week; like '1 ANNOUNCEMENTS'.
-   - Playlists: This is where the lists are present, date and location in the names.  The plan is to keep everything but the sermon slides the same between campuses.
-   - Planning center is where we import the play lists from.  There is a '+' at the bottom of Playlists; 'New PCO Playlist'/Worship services/campus/date and then press 'select'.  Right-click and press "Find library matches".  Sometimes it does not find one or another, so it says "Drop ProPresenter Document Here".  Drag from the library and drop into the box.  If not in the library, can pull from CCLI (Planning center will let me know which ones).  Then right click and select "Convert to non-PCO", which is what finally pulls it in; it then becomes blue.
-   - Unlink button will remove the library stuff from a particular playlist entry, so you can put another one in its place.
 - Delete any conflicting copies of files from the library
    - Search for "Worship team conflicted copy" in the finder.
    - Leave the one that is the entire ProPresenter library copy but delete others.
+- Convert the current service to Non-PCO
+   - Right click on the service for the date we want and select "Convert to non-PCO"
+   - Delete earlier services
 - Drag from the library the announcement reel into the playlist location for announcements.
 - Add slides for all prompts (like Baptism).  You can add using the '+' button and 'New Document' and name it Baptism.  Then copy the slide from the announcements reel and paste into the new document, then delete the old blank slide.
    - There is both a "1 REEL Announcements" for the preview and a "1 Announcements" for the announcements; delete each prompt from the playlist that was a reminder to add it.
@@ -38,6 +37,12 @@
    - Dropbox icon at the top of the screen
    - At the bottom of the dialog, "Up to date" will change into "Pause syncing"
    - Turn of Wifi
+
+Additional information about ProPresenter in case it is needed:
+   - Library is below the preview window.  This is filled in from Planning center and includes place-holders for items to insert, always named starting with '1' for the things that are there every week; like '1 ANNOUNCEMENTS'.
+   - Playlists: This is where the lists are present, date and location in the names.  The plan is to keep everything but the sermon slides the same between campuses.
+   - Planning center is where we import the play lists from.  There is a '+' at the bottom of Playlists; 'New PCO Playlist'/Worship services/campus/date and then press 'select'.  Right-click and press "Find library matches".  Sometimes it does not find one or another, so it says "Drop ProPresenter Document Here".  Drag from the library and drop into the box.  If not in the library, can pull from CCLI (Planning center will let me know which ones).  Then right click and select "Convert to non-PCO", which is what finally pulls it in; it then becomes blue.
+   - Unlink button will remove the library stuff from a particular playlist entry, so you can put another one in its place.
 
 # System setup in Pittsboro
 - Turn on room power using the touchscreen control on the rack to house right of the stage.
