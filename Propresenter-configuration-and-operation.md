@@ -23,17 +23,16 @@
 - For all elements: sermon and announcements, we want to see the slide itself on the Stage Display, so you add a bull horn icon by right clicking and Add cue/Stage display layout/sermon (for both sermon and announcements).  Insert the Song bullhorn for songs.  Click on the first slide for each and make sure that they have the correct preview.
 - Make sure there are never words on the first slide for any song.
 - For all elements: sermon and announcements, we want to see the slide itself on the Stage Display, so you add a bull horn icon by right clicking and Add cue/Stage display layout/sermon (for both sermon and announcements).  Insert the Song bullhorn for songs.  Click on the first slide for each and make sure that they have the correct preview.
-- Template: Songs, use CCC/Template 1. (Select it in the play list and have the letters turn white to change all slides in a song, select just one slide for that).  Words at the top of the screen and large and bold (this is in the template)
-- Sermon is done after the whole rest of the thing is done
-   - Duplicate the playlist first and then add the sermons.  You left-click to select the playlist and then go to the edit menu and select Duplicate.
-   - Edit each file separately to insert the sermon as described below
-   - File/Import/Import Powerpoint.  CCC Staff dropbox/1 Playlist/NCH or PBO/Series name/date and author.  Leave 'Import all slides as JPEG images' selected and then Open.  Once it is in the library: Transitions should be clips (No smoking sign at the right of the top and change to scissors).  Resize the document resolution (see the yellow warning sign).  Clear background cue.  Add the bullhorn cue and select sermon.  Then add a clock cue: right click/Add cue/Timer cue/Elapsed time; right click/edit cues/elapsed time and select action Reset and start timer.
-- Close Propresenter on all computers and then re-enable Dropbox sync and wait for it to synchronize all files to both computers.
+- The sermons are different between the two sites. They are done last
+   - Duplicate the playlist: left-click to select the playlist and then go to the edit menu and select Duplicate.
+   - Edit each file separately to insert the sermon
+      - File/Import/Import Powerpoint.  CCC Staff dropbox/1 Playlist/NCH or PBO/Series name/date and author.  Leave 'Import all slides as JPEG images' selected and then Open.  Once it is in the library: Transitions should be clips (No smoking sign at the right of the top and change to scissors).  Resize the document resolution (see the yellow warning sign).  Clear background cue.  Add the bullhorn cue and select sermon.  Then add a clock cue: right click/Add cue/Timer cue/Elapsed time; right click/edit cues/elapsed time and select action Reset and start timer.
+- Close Propresenter on all computers and then wait for Dropbox to synchronize all files to both computers.
 - Open Propresenter on one computer at a time to ensure that each has the correct information in its files.
 - When Propresenter is running at church, Dropbox must be turned off to avoid changes in the library propagating back.  Do this on both computers.
    - Dropbox icon at the top of the screen
    - At the bottom of the dialog, "Up to date" will change into "Pause syncing"
-   - Turn of Wifi
+- Turn of Wifi
 
 Additional information about ProPresenter in case it is needed:
 - Library is below the preview window.  This is filled in from Planning center and includes place-holders for items to insert, always named starting with '1' for the things that are there every week; like '1 ANNOUNCEMENTS'.
@@ -43,6 +42,7 @@ Additional information about ProPresenter in case it is needed:
 - SongSelect is the CCLI licensing company.  Type song name to find and hit enter if one is missing.
 - Bibles has scripture, insert as needed.
 - View/queue palette shows all the kinds of queues/widgets you can add.
+- Template: Songs, use CCC/Template 1. (Select it in the play list and have the letters turn white to change all slides in a song, select just one slide for that).  Words at the top of the screen and large and bold (this is in the template)
 
 # System setup in Pittsboro
 - Turn on room power using the touchscreen control on the rack to house right of the stage.
