@@ -59,7 +59,7 @@ The Propresenter computer also has a power adapter. Brown laptop bag in sound bo
 - Turn off fluorescent stage and house lights with special light key from the main office.
 - Return the lighting key to the main office.
 
-The ProPresenter computer has several connections, as shown in the two images below.
+The ProPresenter computer has several connections, as shown in the two images below.  Make sure that you plug the USB extender cable labeled **USB External for clicker** into the port and the USB dongle that is part of the remote mouse control into it.
 ![](https://github.com/chatham-community-church/Worship/blob/master/wiki_images/woods_laptop_left.jpg?raw=true)
 ![](https://github.com/chatham-community-church/Worship/blob/master/wiki_images/woods_laptop_right.jpg?raw=true)
 
@@ -86,6 +86,9 @@ Once the connections to the computers and the projector and stage monitor have a
 ## Slide control and editing
 - Right click (or command-click and select one or more slides) to both get a menu and to start editing a slide with a blue screen.  Right click gives a menu that includes disable **(do not delete)** a slide.  "Quick edit" for live editing.
 - If you paste, it puts things after the last blue selected slide.
+
+# Shut down
+- With Vista, play through to the last cue and make sure that all of the lights on the stage and house have gone down before stopping the software.
 
 # Later: MIDI programming
 - Programmed in Vista
