@@ -26,8 +26,14 @@
    - Add '1 Begin service' before the first song.
    - Add **1 Benediction**.
 - Delete the **Communion** prompt unless it is the first day of the month or there is a special communion.
-- Make sure there are never words on the first slide for any song.
-- For all elements: sermon and announcements, we want to see the slide itself on the Stage Display, so you add a bull horn icon by right clicking and Add cue/Stage display layout/sermon (for both sermon and announcements).  Insert the Song bullhorn for songs.  Click on the first slide for each and make sure that they have the correct preview.
+- **For each song**
+   - Make sure there are never words on the first slide for any song.
+   - Make sure the slide backgrounds come from the palette of images for the current sermon series.
+      - Ctrl-click to highlight the first slide
+      - Use the **Video/Image** button to bring up the menu, browse to the folder with sermon series, and drag one of the backgrounds that does not have words on it and drop on the first slide for the song.
+- For all elements: sermon and announcements, we want to see the slide itself on the Stage Display, so you add a bull horn icon by right clicking and Add cue/Stage display layout/sermon (for both sermon and announcements).  Insert the Song bullhorn for songs.  Click on the first slide for each and make sure that they have the correct display.
+   - Use the **Window/Stage display preview** menu item to show this preview and then to turn it off when done.
+- Go through and check the stage display view for all items: Songs should have the song view and others should have the sermon view.
 - The sermons are different between the two sites. They are done last
    - Duplicate the playlist: left-click to select the playlist and then go to the edit menu and select Duplicate.
    - Edit each file separately to insert the sermon
