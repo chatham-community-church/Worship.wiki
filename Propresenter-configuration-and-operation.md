@@ -24,9 +24,6 @@
 - Make sure there are never words on the first slide for any song.
 - For all elements: sermon and announcements, we want to see the slide itself on the Stage Display, so you add a bull horn icon by right clicking and Add cue/Stage display layout/sermon (for both sermon and announcements).  Insert the Song bullhorn for songs.  Click on the first slide for each and make sure that they have the correct preview.
 - Template: Songs, use CCC/Template 1. (Select it in the play list and have the letters turn white to change all slides in a song, select just one slide for that).  Words at the top of the screen and large and bold (this is in the template)
-- SongSelect is the CCLI licensing company.  Type song name to find and hit enter if one is missing.
-- Bibles has scripture, insert as needed.
-- View/queue palette shows all the kinds of queues/widgets you can add.
 - Sermon is done after the whole rest of the thing is done
    - Duplicate the playlist first and then add the sermons.  You left-click to select the playlist and then go to the edit menu and select Duplicate.
    - Edit each file separately to insert the sermon as described below
@@ -39,10 +36,13 @@
    - Turn of Wifi
 
 Additional information about ProPresenter in case it is needed:
-   - Library is below the preview window.  This is filled in from Planning center and includes place-holders for items to insert, always named starting with '1' for the things that are there every week; like '1 ANNOUNCEMENTS'.
-   - Playlists: This is where the lists are present, date and location in the names.  The plan is to keep everything but the sermon slides the same between campuses.
-   - Planning center is where we import the play lists from.  There is a '+' at the bottom of Playlists; 'New PCO Playlist'/Worship services/campus/date and then press 'select'.  Right-click and press "Find library matches".  Sometimes it does not find one or another, so it says "Drop ProPresenter Document Here".  Drag from the library and drop into the box.  If not in the library, can pull from CCLI (Planning center will let me know which ones).  Then right click and select "Convert to non-PCO", which is what finally pulls it in; it then becomes blue.
-   - Unlink button will remove the library stuff from a particular playlist entry, so you can put another one in its place.
+- Library is below the preview window.  This is filled in from Planning center and includes place-holders for items to insert, always named starting with '1' for the things that are there every week; like '1 ANNOUNCEMENTS'.
+- Playlists: This is where the lists are present, date and location in the names.  The plan is to keep everything but the sermon slides the same between campuses.
+- Planning center is where we import the play lists from.  There is a '+' at the bottom of Playlists; 'New PCO Playlist'/Worship services/campus/date and then press 'select'.  Right-click and press "Find library matches".  Sometimes it does not find one or another, so it says "Drop ProPresenter Document Here".  Drag from the library and drop into the box.  If not in the library, can pull from CCLI (Planning center will let me know which ones).  Then right click and select "Convert to non-PCO", which is what finally pulls it in; it then becomes blue.
+- Unlink button will remove the library stuff from a particular playlist entry, so you can put another one in its place.
+- SongSelect is the CCLI licensing company.  Type song name to find and hit enter if one is missing.
+- Bibles has scripture, insert as needed.
+- View/queue palette shows all the kinds of queues/widgets you can add.
 
 # System setup in Pittsboro
 - Turn on room power using the touchscreen control on the rack to house right of the stage.
