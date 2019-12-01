@@ -11,9 +11,11 @@
    - Right click on the service for the date we want and select "Convert to non-PCO"
    - Delete earlier services
 - **1 REEL Announcements**: Drag from the library into the two places it lives (start and end)
-   - The last slide has to be enabled for looping to work.  It has to be set to "go to next" in the right-click menu.  Also clear the background for all slides that don't have an explicit background.
-      - Right click 'Remove Queue ... background' on the slide itself to remove the background.  You can't do that from the editor.  You will also need to right-click/Add Cue/Add clear action cue/clear background
    - Timer control box in the upper right of a slide controls all of them; click and select 15 seconds.
+   - Make sure that the **Elder on call** slide is the last slide
+      - Make sure that it is the correct elder
+      - The last slide has to be enabled for looping to work.  It has to be set to "go to next" in the right-click menu.  Also clear the background for all slides that don't have an explicit background.
+      - Right click 'Remove Queue ... background' on the slide itself to remove the background.  You can't do that from the editor.  You will also need to right-click/Add Cue/Add clear action cue/clear background
    - Do not delete slides from the reel; only disable them (this lets us turn them back on later if they are needed, and lets us use them for templates).
 - Drag from **1 Announcements** into the proper location
    - Make sure we have the correct announcements by looking at email from Michelle Stith or from the planning team.
