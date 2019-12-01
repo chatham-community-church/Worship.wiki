@@ -10,16 +10,16 @@
 - Convert the current service to Non-PCO
    - Right click on the service for the date we want and select "Convert to non-PCO"
    - Delete earlier services
-- Drag from the library the announcement reel into the playlist location for announcements.
-- Add slides for all prompts (like Baptism).  You can add using the '+' button and 'New Document' and name it Baptism.  Then copy the slide from the announcements reel and paste into the new document, then delete the old blank slide.
-   - There is both a "1 REEL Announcements" for the preview and a "1 Announcements" for the announcements; delete each prompt from the playlist that was a reminder to add it.
+- REEL Announcements: Drag from the library into the two places it lives (start and end)
+   - The last slide has to be enabled for looping to work.  It has to be set to "go to next" in the right-click menu.  Also clear the background for all slides that don't have an explicit background.
+      - Right click 'Remove Queue ... background' on the slide itself to remove the background.  You can't do that from the editor.  You will also need to right-click/Add Cue/Add clear action cue/clear background
+   - Timer control box in the upper right of a slide controls all of them; click and select 15 seconds.
+- Drag from **1 Announcements** into the proper location
+   - Make sure we have the correct announcements by looking at **(@todo Something online somewhere Michelle will tell me about?)**
+   - Turn off backgrounds on all announcements slides that do not have backgrounds.
+- Add slides for all other prompts (like Baptism).  You can add using the '+' button and 'New Document' and name it Baptism.  Then copy the slide from the announcements reel and paste into the new document, then delete the old blank slide.
    - Add '1 Begin service' before the first song.
-   - Turn off backgrounds on all announcements slides that do not have backgrounds.
-- Make sure we have the correct announcements by looking at **(@todo Something online somewhere Michelle will tell me about?)**
-- REEL Announcements: The last slide has to be enabled for looping to work.  It has to be set to "go to next" in the right-click menu.  Also clear the background for all slides that don't have an explicit background.
-   - Right click 'Remove Queue ... background' on the slide itself to remove the background.  You can't do that from the editor.  You will also need to right-click/Add Cue/Add clear action cue/clear background
-   - Timer control box in the upper right of a slide controls all of them; right click and select 15 seconds.
-   - Turn off backgrounds on all announcements slides that do not have backgrounds.
+   - Add **1 Benediction**.
 - Make sure there are never words on the first slide for any song.
 - For all elements: sermon and announcements, we want to see the slide itself on the Stage Display, so you add a bull horn icon by right clicking and Add cue/Stage display layout/sermon (for both sermon and announcements).  Insert the Song bullhorn for songs.  Click on the first slide for each and make sure that they have the correct preview.
 - The sermons are different between the two sites. They are done last
